@@ -1,1 +1,3 @@
 Este es el archivo COMPONENTE
+
+Cambio en la linea 3 por AngelPaneque
